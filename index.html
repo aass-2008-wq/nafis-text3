@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>نص قرائي – صلاح الدين الأيوبي</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--blue:#0b2d5c;--gold:#d6b25e;--bg:#f4f7fc;--muted:#6b7a90}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Tajawal",Arial,sans-serif;background:var(--bg);color:var(--blue)}
+    header{
+      background:#fff;border-bottom:1px solid #ddd;padding:12px 16px;
+      display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px
+    }
+    h1{margin:0;font-size:18px;font-weight:1000}
+    .btn{
+      padding:10px 14px;border-radius:12px;border:1px solid var(--gold);
+      background:#fff7e0;color:var(--blue);font-weight:1000;text-decoration:none;cursor:pointer
+    }
+    .wrap{max-width:900px;margin:auto;padding:16px}
+    .badge{
+      display:inline-block;margin:0 6px 10px 0;padding:8px 12px;border-radius:999px;
+      background:#eef3fb;font-weight:900;border:1px solid rgba(0,0,0,.05)
+    }
+    .card{
+      background:#fff;border-radius:16px;border:1px solid #ddd;
+      padding:16px;margin-top:14px
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>نص قرائي – صلاح الدين الأيوبي</h1>
+  <a class="btn" href="https://aass-2008-wq.github.io/lughti-nafis/">⬅ رجوع للمنصة</a>
+</header>
+
+<main class="wrap">
+  <div class="badge" id="who">👤 الطالب: —</div>
+  <div class="badge" id="cls">🏫 الشعبة: —</div>
+
+  <section class="card">
+    <strong>النص القرائي:</strong>
+    <p style="line-height:2;font-weight:800;margin-top:10px;color:#22324a">
+      في زمنٍ مضى، حين ضعفت الأمة واشتدت المحن، وتفرّق الناس شيعًا وأحزابًا، ظهر قائدٌ
+      عظيم هو صلاح الدين الأيوبي، رجلٌ عرف قيمة الدين، وأدرك أن الأمة لا تنهض إلا بالعلم
+      والقوة والوحدة. لم يكن صلاح الدين فارسًا في ساحة القتال فحسب، بل كان قائدًا عادلاً،
+      رقيق القلب، يحب الخير للناس جميعًا، مسلمهم وغير مسلمهم.
+    </p>
+    <p style="line-height:2;font-weight:800;color:#22324a">
+      عندما فتح بيت المقدس بعد سنوات طويلة من الاحتلال، لم ينتقم، ولم يظلم، ولم يعتدِ،
+      بل دخل دخول الواثق الذي يعرف أن الله أمر بالعدل والإحسان. ترك للناس أمانهم، وحفظ
+      كنائسهم، وصان أرواحهم وأموالهم، فتعجب العدو قبل الصديق من خُلقه وعدله، وشهد التاريخ
+      له بأنه كان فارسًا نبيلاً، لا يحمل في قلبه حقدًا، بل يحمل رسالةً ساميةً، هي رسالة
+      الإسلام في الرحمة والإنصاف.
+    </p>
+    <p style="line-height:2;font-weight:800;color:#22324a">
+      وكان صلاح الدين شديد الحرص على الصلاة، شديد التواضع رغم عِظم مكانته. لم يكن يحب
+      المظاهر ولا التفاخر، بل كان ينام أحيانًا على الأرض، ويأكل طعامًا بسيطًا، ويكثر من
+      ذكر الله، لأنه كان يعلم أن القوة الحقيقية ليست في السيف وحده، بل في القلب المؤمن،
+      والعقل الواعي، والخلق الكريم. وكان يحث جنوده على الإخلاص في النية، ويذكّرهم بأن
+      النصر من عند الله، وأن عليهم أن يأخذوا بالأسباب ثم يتوكلوا على ربهم.
+    </p>
+    <p style="line-height:2;font-weight:800;color:#22324a">
+      هذه القصة تعلّمنا أن البطولة ليست قوة جسد فقط، بل هي أخلاق ومبادئ وعدل ورحمة وثبات
+      على الحق، وأن القائد الحقيقي هو من يجمع بين الشجاعة والتواضع، وبين القوة والإنصاف،
+      فيكسب احترام أعدائه قبل أصدقائه.
+    </p>
+
+    <p style="color:var(--muted);font-weight:900;margin-top:8px">
+      تأمل النص، وحاول أن تستخرج صفات القائد المسلم من سيرة صلاح الدين، وكيف يمكن أن نقتدي
+      به في زماننا.
+    </p>
+  </section>
+</main>
+
+<script>
+  const p = new URLSearchParams(location.search);
+  const n = p.get("name");
+  const c = p.get("cls");
+  const s = JSON.parse(localStorage.getItem("studentData") || "null");
+
+  document.getElementById("who").textContent =
+    "👤 الطالب: " + (n || (s && s.name) || "—");
+  document.getElementById("cls").textContent =
+    "🏫 الشعبة: " + (c || (s && s.classroom) || "—");
+</script>
+
+</body>
+</html>
